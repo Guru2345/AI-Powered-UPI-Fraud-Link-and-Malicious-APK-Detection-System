@@ -1,6 +1,6 @@
 import { LockKeyhole, Search, ShieldAlert, ShieldCheck, ShieldX } from 'lucide-react';
 import { useState } from 'react';
-import permissionLeakExamples from '../data/permission-leak-examples.json';
+import permissionLeakExamples from '../presets/permission-leak-examples.json';
 import type { DetectionReport, UrlTechnicalDetails } from '../types/security';
 import { ReportView } from './ReportView';
 

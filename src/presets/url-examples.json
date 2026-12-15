@@ -1,0 +1,50 @@
+[
+  {
+    "id": "phonepe-kyc-phish",
+    "label": "PhonePe KYC Phish",
+    "url": "http://phonepe-kyc-reward.xyz/verify?action=update",
+    "description": "High-risk brand impersonation phishing link over insecure HTTP on a .xyz domain"
+  },
+  {
+    "id": "paytm-ip-apk-dropper",
+    "label": "Paytm IP APK Dropper",
+    "url": "http://198.51.100.42:8080/paytm-cashback/Paytm_Reward_Update.apk",
+    "description": "Raw IP address hosting an unverified APK dropper disguised as Paytm"
+  },
+  {
+    "id": "gpay-lookalike-typo",
+    "label": "GPay Lookalike Domain",
+    "url": "https://gpay-cashback-claim.top/login/verify-pin",
+    "description": "Typosquatting / brand-impersonating cashback lure requesting PIN verification"
+  },
+  {
+    "id": "sbi-pan-phish",
+    "label": "SBI PAN Update Phish",
+    "url": "http://sbi-yono-pan-update.icu/portal/kyc-login",
+    "description": "Fake SBI YONO PAN/KYC portal on suspicious .icu domain"
+  },
+  {
+    "id": "hdfc-session-click",
+    "label": "HDFC Reward Redirect",
+    "url": "https://hdfc-points-redeem.click/auth/otp-confirm",
+    "description": "Reward point redemption scam harvesting banking OTP credentials"
+  },
+  {
+    "id": "shortener-redirect-lure",
+    "label": "Shortened Refund Link",
+    "url": "https://bit.ly/claim-upi-refund-now",
+    "description": "URL shortener masking final destination in an urgent refund lure"
+  },
+  {
+    "id": "official-npci",
+    "label": "Official NPCI",
+    "url": "https://www.npci.org.in/",
+    "description": "Verified official National Payments Corporation of India website"
+  },
+  {
+    "id": "official-phonepe",
+    "label": "Official PhonePe",
+    "url": "https://www.phonepe.com/",
+    "description": "Verified official PhonePe merchant and consumer website"
+  }
+]

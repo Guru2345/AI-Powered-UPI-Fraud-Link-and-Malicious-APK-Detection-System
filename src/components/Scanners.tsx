@@ -1,9 +1,9 @@
 import jsQR from 'jsqr';
 import { FileCode2, Link2, QrCode, Search, Upload } from 'lucide-react';
 import { useRef, useState } from 'react';
-import apkExamples from '../data/apk-examples.json';
-import upiExamples from '../data/upi-examples.json';
-import urlExamples from '../data/url-examples.json';
+import apkExamples from '../presets/apk-examples.json';
+import upiExamples from '../presets/upi-examples.json';
+import urlExamples from '../presets/url-examples.json';
 import type { DetectionReport } from '../types/security';
 import { ReportView } from './ReportView';
 

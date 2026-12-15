@@ -1,6 +1,6 @@
 import { ListChecks, MessageSquareWarning, Search } from 'lucide-react';
 import { useState } from 'react';
-import smsBatchExamples from '../data/sms-batch-examples.json';
+import smsBatchExamples from '../presets/sms-batch-examples.json';
 import type { BatchScanResponse, DetectionReport } from '../types/security';
 import { ClassificationLabel, ReportView } from './ReportView';
 

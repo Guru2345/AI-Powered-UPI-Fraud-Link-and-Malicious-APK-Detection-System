@@ -1,0 +1,47 @@
+{
+  "messages": [
+    {
+      "id": "sbi-kyc-sms",
+      "label": "SBI KYC Block SMS",
+      "message": "URGENT: Dear SBI Customer, your YONO account will be suspended today due to pending PAN KYC. Update immediately at http://sbi-yono-pan-update.icu/portal/kyc-login or verify Rs 1 via upi://collect?pa=sbi.kyc@axl&am=1&tn=KYC_Verify"
+    },
+    {
+      "id": "phonepe-cashback-wa",
+      "label": "PhonePe Cashback WhatsApp",
+      "message": "Congratulations! You received Rs 4,999 PhonePe Scratch Card cashback. Claim within 10 mins: https://phonepe-kyc-reward.xyz/claim or approve request on phonepe.refunddesk@axl"
+    },
+    {
+      "id": "courier-apk-sms",
+      "label": "Courier APK Dropper SMS",
+      "message": "Your parcel delivery failed due to incomplete address. Download tracking update app from http://198.51.100.42:8080/track/IndiaPost_Update.apk and confirm delivery."
+    },
+    {
+      "id": "legit-utility-sms",
+      "label": "Legit Utility Reminder",
+      "message": "Reminder: Your electricity bill #88421 for INR 1,180 is due on 20th. Pay safely on https://www.npci.org.in/ or via official biller bescom.billpay@icici"
+    }
+  ],
+  "batches": [
+    {
+      "id": "phishing-campaign-mix",
+      "label": "Mixed Phishing & Safe Batch",
+      "targets": [
+        "http://phonepe-kyc-reward.xyz/verify?action=update",
+        "https://gpay-cashback-claim.top/login/verify-pin",
+        "upi://collect?pa=phonepe.refunddesk@axl&pn=PhonePe%20Cashback&am=4999&tn=Approve%20PIN%20for%20refund",
+        "https://www.npci.org.in/",
+        "upi://pay?pa=freshmart.retail@okhdfcbank&pn=FreshMart&am=420&cu=INR"
+      ]
+    },
+    {
+      "id": "bank-sms-urls",
+      "label": "Banking Impersonation Links",
+      "targets": [
+        "http://sbi-yono-pan-update.icu/portal/kyc-login",
+        "https://hdfc-points-redeem.click/auth/otp-confirm",
+        "http://198.51.100.42:8080/paytm-cashback/Paytm_Reward_Update.apk",
+        "https://www.phonepe.com/"
+      ]
+    }
+  ]
+}

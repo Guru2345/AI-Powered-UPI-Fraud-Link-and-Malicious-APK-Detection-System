@@ -1,0 +1,182 @@
+[
+  {
+    "id": "suspicious",
+    "label": "Fake PhonePe KYC Trojan",
+    "fileName": "synthetic-phonepe-kyc-trojan-sample.apk",
+    "description": "SMS OTP stealer + Accessibility overlay trojan impersonating PhonePe KYC update",
+    "packageName": "com.phonepe.kyc.reward.helper",
+    "versionName": "2.4.1",
+    "versionCode": 241,
+    "minSdkVersion": 21,
+    "targetSdkVersion": 28,
+    "permissions": [
+      "android.permission.INTERNET",
+      "android.permission.RECEIVE_SMS",
+      "android.permission.READ_SMS",
+      "android.permission.SEND_SMS",
+      "android.permission.READ_CONTACTS",
+      "android.permission.SYSTEM_ALERT_WINDOW",
+      "android.permission.BIND_ACCESSIBILITY_SERVICE",
+      "android.permission.REQUEST_INSTALL_PACKAGES",
+      "android.permission.RECEIVE_BOOT_COMPLETED"
+    ],
+    "debuggable": true,
+    "usesCleartextTraffic": true,
+    "activities": [
+      "com.phonepe.kyc.reward.helper.MainActivity",
+      "com.phonepe.kyc.reward.helper.OverlayPinActivity"
+    ],
+    "services": [
+      {
+        "name": "com.phonepe.kyc.reward.helper.KeylogAccessibilityService",
+        "permission": "android.permission.BIND_ACCESSIBILITY_SERVICE"
+      }
+    ],
+    "receivers": [
+      "com.phonepe.kyc.reward.helper.SmsInterceptReceiver",
+      "com.phonepe.kyc.reward.helper.BootPersistenceReceiver"
+    ],
+    "dexStrings": [
+      "android.telephony.SmsManager",
+      "dalvik.system.DexClassLoader",
+      "android.accessibilityservice.AccessibilityService",
+      "onAccessibilityEvent",
+      "https://api.telegram.org/bot123456:FAKE_TOKEN/sendMessage",
+      "http://phonepe-kyc-reward.xyz/upload-otp"
+    ],
+    "includeCertificate": false
+  },
+  {
+    "id": "loan-spyware",
+    "label": "Predatory Instant Loan Spyware",
+    "fileName": "synthetic-instant-cash-loan-sample.apk",
+    "description": "Unverified instant loan APK harvesting contacts, call logs, SMS, and GPS for extortion",
+    "packageName": "com.instantcash.fastloan.helper",
+    "versionName": "1.0.9",
+    "versionCode": 109,
+    "minSdkVersion": 21,
+    "targetSdkVersion": 27,
+    "permissions": [
+      "android.permission.INTERNET",
+      "android.permission.READ_SMS",
+      "android.permission.RECEIVE_SMS",
+      "android.permission.READ_CONTACTS",
+      "android.permission.READ_CALL_LOG",
+      "android.permission.CAMERA",
+      "android.permission.ACCESS_FINE_LOCATION",
+      "android.permission.READ_PHONE_STATE",
+      "android.permission.RECEIVE_BOOT_COMPLETED"
+    ],
+    "debuggable": true,
+    "usesCleartextTraffic": true,
+    "activities": [
+      "com.instantcash.fastloan.helper.LoanFormActivity"
+    ],
+    "services": [
+      {
+        "name": "com.instantcash.fastloan.helper.SyncHarvestService"
+      }
+    ],
+    "receivers": [
+      "com.instantcash.fastloan.helper.BootReceiver"
+    ],
+    "dexStrings": [
+      "android.telephony.SmsManager",
+      "android.telephony.TelephonyManager",
+      "getDeviceId",
+      "Runtime.getRuntime().exec",
+      "http://198.51.100.77/collect-contacts"
+    ],
+    "includeCertificate": false
+  },
+  {
+    "id": "fake-bank-overlay",
+    "label": "SBI YONO Screen Overlay RAT",
+    "fileName": "synthetic-sbi-yono-overlay-sample.apk",
+    "description": "Banking overlay malware abusing AccessibilityService and PackageInstaller persistence",
+    "packageName": "com.sbi.yono.security.updater",
+    "versionName": "3.1.0",
+    "versionCode": 310,
+    "minSdkVersion": 22,
+    "targetSdkVersion": 28,
+    "permissions": [
+      "android.permission.INTERNET",
+      "android.permission.READ_SMS",
+      "android.permission.SYSTEM_ALERT_WINDOW",
+      "android.permission.BIND_ACCESSIBILITY_SERVICE",
+      "android.permission.REQUEST_INSTALL_PACKAGES",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.QUERY_ALL_PACKAGES"
+    ],
+    "debuggable": false,
+    "usesCleartextTraffic": true,
+    "activities": [
+      "com.sbi.yono.security.updater.FakePinPromptActivity"
+    ],
+    "services": [
+      {
+        "name": "com.sbi.yono.security.updater.RemoteAssistService",
+        "permission": "android.permission.BIND_ACCESSIBILITY_SERVICE"
+      }
+    ],
+    "receivers": [
+      "com.sbi.yono.security.updater.PersistBootReceiver"
+    ],
+    "dexStrings": [
+      "android.accessibilityservice.AccessibilityService",
+      "performGlobalAction",
+      "PackageInstaller",
+      "dalvik.system.DexClassLoader",
+      "http://sbi-yono-pan-update.icu/c2/gate"
+    ],
+    "includeCertificate": false
+  },
+  {
+    "id": "benign",
+    "label": "Benign Offline Notes APK",
+    "fileName": "synthetic-offline-notes-benign.apk",
+    "description": "Clean signed offline utility APK with zero dangerous permissions",
+    "packageName": "com.example.offlinenotes",
+    "versionName": "1.2.0",
+    "versionCode": 12,
+    "minSdkVersion": 24,
+    "targetSdkVersion": 34,
+    "permissions": [],
+    "debuggable": false,
+    "usesCleartextTraffic": false,
+    "activities": [
+      "com.example.offlinenotes.NotesHomeActivity"
+    ],
+    "services": [],
+    "receivers": [],
+    "dexStrings": [
+      "androidx.appcompat.app.AppCompatActivity",
+      "java.lang.StringBuilder"
+    ],
+    "includeCertificate": true
+  },
+  {
+    "id": "benign-calculator",
+    "label": "Benign Ledger Calculator APK",
+    "fileName": "synthetic-ledger-calc-benign.apk",
+    "description": "Signed expense calculator APK requesting no SMS, overlay, or network permissions",
+    "packageName": "com.example.ledgercalc",
+    "versionName": "2.0.3",
+    "versionCode": 203,
+    "minSdkVersion": 26,
+    "targetSdkVersion": 34,
+    "permissions": [],
+    "debuggable": false,
+    "usesCleartextTraffic": false,
+    "activities": [
+      "com.example.ledgercalc.CalculatorActivity"
+    ],
+    "services": [],
+    "receivers": [],
+    "dexStrings": [
+      "androidx.core.app.ComponentActivity",
+      "java.math.BigDecimal"
+    ],
+    "includeCertificate": true
+  }
+]

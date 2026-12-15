@@ -25,7 +25,7 @@ import { analyzeUrl } from './server/urlAnalyzer.ts';
 
 dotenv.config();
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 const MAX_APK_BYTES = 50 * 1024 * 1024; // 50 MB limit
 const QUARANTINE_DIR = path.resolve(process.cwd(), 'quarantine_apks');
 const SAFETY_DISCLAIMER =
@@ -305,7 +305,7 @@ async function startServer() {
   app.get('/api/presets', (_req, res) => {
     try {
       const readJson = (name: string) =>
-        JSON.parse(fs.readFileSync(path.resolve(process.cwd(), 'src/data', name), 'utf8'));
+        JSON.parse(fs.readFileSync(path.resolve(process.cwd(), 'src/presets', name), 'utf8'));
       res.json({
         urls: readJson('url-examples.json'),
         upi: readJson('upi-examples.json'),

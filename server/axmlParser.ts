@@ -303,7 +303,7 @@ interface ApkFixtureProfile {
 }
 
 function loadApkFixtures(): ApkFixtureProfile[] {
-  const filePath = path.resolve(process.cwd(), 'src/data/apk-examples.json');
+  const filePath = path.resolve(process.cwd(), 'src/presets/apk-examples.json');
   const raw = fs.readFileSync(filePath, 'utf8');
   return JSON.parse(raw) as ApkFixtureProfile[];
 }

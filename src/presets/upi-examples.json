@@ -1,0 +1,38 @@
+[
+  {
+    "id": "phonepe-refund-collect",
+    "label": "Fake PhonePe Refund Collect",
+    "payload": "upi://collect?pa=phonepe.refunddesk@axl&pn=PhonePe%20Cashback&am=4999&cu=INR&tn=Approve%20PIN%20to%20receive%20refund",
+    "description": "Collect request falsely promising cashback/refund to trick victim into entering UPI PIN"
+  },
+  {
+    "id": "lottery-mandate-trap",
+    "label": "AutoPay Mandate Scam",
+    "payload": "upi://mandate?pa=prize.claimdesk@ybl&pn=KBC%20Lucky%20Winner&am=15000&cu=INR&tn=Verify%20AutoPay%20mandate%20for%20prize",
+    "description": "Deceptive UPI AutoPay mandate requesting recurring debit under prize claim pretext"
+  },
+  {
+    "id": "paytm-callback-phish",
+    "label": "Paytm Support Phish Handle",
+    "payload": "upi://pay?pa=paytm.kychelpdesk99@okicici&pn=Paytm%20KYC%20Team&am=2499&cu=INR&tn=Reactivate%20blocked%20wallet&url=http://paytm-kyc-help.xyz/ticket",
+    "description": "Impersonates Paytm support with an insecure phishing callback URL"
+  },
+  {
+    "id": "unverified-vpa-handle",
+    "label": "Suspicious VPA Handle",
+    "payload": "support.kyc.refund@unknownpsp",
+    "description": "Raw VPA using unrecognized PSP handle and KYC/refund lure keywords"
+  },
+  {
+    "id": "merchant-grocery-pay",
+    "label": "Verified Grocery Merchant",
+    "payload": "upi://pay?pa=freshmart.retail@okhdfcbank&pn=FreshMart%20Supermarket&am=420&cu=INR&tn=Order%20Invoice%204412",
+    "description": "Legitimate pay intent to a standard PSP handle with normal purchase note"
+  },
+  {
+    "id": "utility-billdesk-pay",
+    "label": "Utility Bill Payment",
+    "payload": "upi://pay?pa=bescom.billpay@icici&pn=BESCOM%20Electricity&am=1180&cu=INR&tn=Monthly%20Electricity%20Bill",
+    "description": "Benign electricity utility bill payment URI"
+  }
+]
