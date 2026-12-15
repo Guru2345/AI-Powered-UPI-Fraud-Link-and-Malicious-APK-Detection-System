@@ -1,3 +1,5 @@
+deploy link: https://ai-powered-upi-fraud-link-and-malicious-ne4e.onrender.com
+
 # AI-Powered UPI Fraud Link and Malicious APK Detection System
 
 An intelligent cybersecurity platform protecting users against online payment fraud, UPI collect scams, phishing websites, and malicious Android APK applications before they click, pay, or install.
