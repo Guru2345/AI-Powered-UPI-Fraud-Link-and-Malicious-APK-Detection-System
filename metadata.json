@@ -1,0 +1,8 @@
+{
+  "name": "AI-Powered UPI Fraud Link and Malicious APK Detection System",
+  "description": "Intelligent cybersecurity platform analyzing suspicious URLs, UPI payment links/QR codes, and Android APK files using static analysis, ML ensembles, threat intelligence, and AI threat explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
